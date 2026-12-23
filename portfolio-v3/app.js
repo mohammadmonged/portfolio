@@ -40,8 +40,8 @@ function showProject(project) {
   const s=strings[language];
   if(project==='shifaa') {
     content.innerHTML='<h2 id="dialog-title">'+s.shifaaTitle+'</h2><p>'+s.shifaaDesc+'</p>'+
-      '<iframe class="figma-preview" title="Shifaa Figma prototype" src="https://embed.figma.com/proto/OouvH2AYSxdZfE1hlzZlrj/%D8%B4%D9%81%D8%A7%D8%A1?node-id=39-226&amp;page-id=39%3A4&amp;starting-point-node-id=39%3A7&amp;embed-host=share" allowfullscreen></iframe>'+
-      '<div class="actions"><a target="_blank" rel="noopener noreferrer" href="https://www.figma.com/proto/OouvH2AYSxdZfE1hlzZlrj/%D8%B4%D9%81%D8%A7%D8%A1?node-id=39-226&amp;page-id=39%3A4&amp;starting-point-node-id=39%3A7">'+s.figma+'</a></div>';
+      '<iframe class="figma-preview" title="Shifaa Figma prototype" src="https://embed.figma.com/proto/OouvH2AYSxdZfE1hlzZlrj/%D8%B4%D9%81%D8%A7%D8%A1?node-id=3-112&amp;page-id=3%3A94&amp;starting-point-node-id=3%3A112&amp;embed-host=share" allowfullscreen></iframe>'+
+      '<div class="actions"><a target="_blank" rel="noopener noreferrer" href="https://www.figma.com/proto/OouvH2AYSxdZfE1hlzZlrj/%D8%B4%D9%81%D8%A7%D8%A1?node-id=3-112&amp;page-id=3%3A94&amp;starting-point-node-id=3%3A112">'+s.figma+'</a></div>';
   } else if(project==='pilot' || project==='coffee') {
     const pilot=project==='pilot', asset=pilot?'طياريان.png':'coffee.png';
     content.innerHTML='<img class="project-art" src="assets/'+asset+'" alt=""><h2 id="dialog-title">'+(pilot?(language==='ar'?'طياريان':'Tayarian'):(language==='ar'?'بن العميد':'Al Ameed Coffee'))+'</h2><p>'+s[project+'Desc']+'</p>';
