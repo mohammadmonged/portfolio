@@ -6,6 +6,10 @@
   <meta name="theme-color" content="#f5f2eb">
   <title>Mohammad Monged | Visual Portfolio</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .hero-shifaa{background:linear-gradient(140deg,#23483e,#52836f 58%,#9dc5ad);color:#fff}
+    .hero-health{position:absolute;left:50%;top:43%;transform:translate(-50%,-50%);display:grid;place-items:center;width:43%;aspect-ratio:1;border-radius:28%;background:linear-gradient(145deg,#e4f4e9,#a6d1b7);color:#427b61;font-size:clamp(70px,12vw,190px);line-height:1;box-shadow:0 24px 55px #163b3166;direction:ltr}
+  </style>
 </head>
 <body>
   <header class="site-header wrap">
@@ -27,12 +31,11 @@
         <p data-i18n="intro">ملف أعمال يجمع تصاميم الواجهات الرقمية وتجارب الحركة، من الفكرة إلى العرض البصري.</p>
         <a class="primary" href="#work"><span data-i18n="explore">استكشف الأعمال</span><span aria-hidden="true">↘</span></a>
       </div>
-      <button class="hero-visual" type="button" data-project="careem" aria-label="عرض مشروع كريم">
+      <button class="hero-visual hero-shifaa" type="button" data-project="shifaa" aria-label="عرض مشروع شفاء">
         <span class="visual-grid"></span><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
         <span class="visual-label">01 / FEATURED</span>
-        <span class="device device-back"><img src="assets/careem-5.png" alt=""></span>
-        <span class="device device-front"><img src="assets/careem-4.png" alt="واجهة كريم"></span>
-        <span class="visual-caption"><b>Careem</b><small>FIGMA / UI DESIGN</small></span>
+        <span class="hero-health" aria-hidden="true">✚</span>
+        <span class="visual-caption"><b>Shifaa</b><small>FIGMA / UI DESIGN</small></span>
         <span class="round-arrow" aria-hidden="true">↗</span>
       </button>
     </section>
@@ -40,27 +43,27 @@
       <div class="section-heading"><div><div class="kicker">01 / WORK</div><h2 data-i18n="selected">الأعمال المختارة</h2></div><span class="count">05 PROJECTS</span></div>
       <div class="project-grid">
         <article class="card">
+          <button class="cover shifaa-cover" type="button" data-project="shifaa" aria-label="عرض مشروع شفاء">
+            <span class="mini-label">SHIFAA / UI</span>
+            <span class="health-symbol" aria-hidden="true">✚</span>
+            <span class="pending" data-i18n="shifaaPreview">نموذج تفاعلي ↗</span>
+          </button>
+          <div class="meta"><span>FIGMA</span><span>01 / 05</span></div>
+          <h3 data-i18n="shifaaTitle">شفاء</h3>
+          <p data-i18n="shifaaDesc">تصميم واجهات شفاء الصحية مع نموذج تفاعلي في Figma.</p>
+          <button class="text-button" type="button" data-project="shifaa" data-i18n="view">عرض المشروع ↗</button>
+        </article>
+        <article class="card">
           <button class="cover careem-cover" type="button" data-project="careem" aria-label="عرض مشروع كريم">
             <span class="mini-label">CAREEM / UI</span>
             <span class="mini-device"><img src="assets/careem-4.png" alt=""></span>
             <span class="mini-device second"><img src="assets/careem-5.png" alt=""></span>
             <span class="round-arrow">↗</span>
           </button>
-          <div class="meta"><span>FIGMA</span><span>01 / 05</span></div>
+          <div class="meta"><span>FIGMA</span><span>02 / 05</span></div>
           <h3>Careem App Redesign</h3>
           <p data-i18n="careemDesc">إعادة تصميم واجهات كريم لخدمات الطعام والبقالة باللغة العربية.</p>
           <button class="text-button" type="button" data-project="careem" data-i18n="view">عرض المشروع ↗</button>
-        </article>
-        <article class="card">
-          <button class="cover shifaa-cover" type="button" data-project="shifaa" aria-label="عرض مشروع شفاء">
-            <span class="mini-label">SHIFAA / UI</span>
-            <span class="health-symbol" aria-hidden="true">✚</span>
-            <span class="pending" data-i18n="shifaaPreview">نموذج تفاعلي ↗</span>
-          </button>
-          <div class="meta"><span>FIGMA</span><span>02 / 05</span></div>
-          <h3 data-i18n="shifaaTitle">شفاء</h3>
-          <p data-i18n="shifaaDesc">تصميم واجهات شفاء الصحية مع نموذج تفاعلي في Figma.</p>
-          <button class="text-button" type="button" data-project="shifaa" data-i18n="view">عرض المشروع ↗</button>
         </article>
         <article class="card">
           <button class="cover motion-cover" type="button" data-project="mmo" aria-label="تشغيل فيديو MMO">
@@ -101,6 +104,6 @@
     <div class="dialog-head"><span class="kicker">PROJECT / DETAILS</span><button id="close" type="button" aria-label="Close">×</button></div>
     <div id="dialog-content"></div>
   </dialog>
-  <script src="app.js?v=links-2"></script>
+  <script src="app.js?v=order-3"></script>
 </body>
 </html>
