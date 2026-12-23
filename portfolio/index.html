@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f1e9">
+<title>Mohammad Monged — Visual Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header wrap">
+ <a class="brand" href="#top" aria-label="Mohammad Monged home"><span class="monogram">M<span>M</span></span><span class="brand-name">Mohammad Monged<small>Visual portfolio</small></span></a>
+ <nav aria-label="Main navigation"><a href="#work" data-key="work">Work</a><a href="#about" data-key="about">About</a><button id="language" aria-label="Change language">عربي</button></nav>
+</header>
+<main id="top">
+ <section class="hero wrap">
+  <div class="intro">
+   <div class="eyebrow"><i></i><span data-key="eyebrow">Independent creative portfolio</span></div>
+   <h1 data-key="headline">Designing<br>visual <em>worlds.</em></h1>
+   <p data-key="intro">A collection of visual identities and interface explorations by Mohammad Monged.</p>
+   <a class="cta" href="#work"><span data-key="explore">Explore selected work</span><span aria-hidden="true">↗</span></a>
+  </div>
+  <figure class="hero-art">
+   <button class="art-button" data-project="arq" aria-label="Open ARQ identity project"><img src="assets/arq-poster.svg" alt="ARQ orbital ribbon identity poster"></button>
+   <figcaption><span>01 / ARQ FORM STUDIO</span><span data-key="featured">Featured identity</span></figcaption>
+  </figure>
+ </section>
+ <section id="work" class="work wrap">
+  <div class="section-head"><div><div class="kicker">01 / WORK</div><h2 data-key="selected">Selected work</h2></div><span class="count">02 PROJECTS</span></div>
+  <div class="projects">
+   <article class="project">
+    <button class="cover board" data-project="arq" aria-label="View ARQ identity"><img src="assets/arq-identity-board.svg" alt="ARQ brand identity board with typography and palette"><span class="open-icon">↗</span></button>
+    <div class="project-meta"><span class="tag" data-key="identity">Visual identity</span><span>01 / 02</span></div>
+    <h3>ARQ Form Studio</h3><p data-key="arqDesc">An original identity study built around a continuous orbital ribbon.</p>
+    <button class="text-link" data-project="arq"><span data-key="view">View project</span> ↗</button>
+   </article>
+   <article class="project">
+    <button class="cover careem" data-project="careem" aria-label="View Careem interface project">
+     <span class="careem-label">CAREEM / INTERFACE STUDY</span>
+     <span class="phone phone-back"><img src="assets/careem-4.png" alt=""></span>
+     <span class="phone phone-front"><img src="assets/careem-5.png" alt=""></span>
+     <span class="open-icon">↗</span>
+    </button>
+    <div class="project-meta"><span class="tag" data-key="ui">Interface design</span><span>02 / 02</span></div>
+    <h3>Careem App Redesign</h3><p data-key="careemDesc">An Arabic interface exploration for everyday mobility and food discovery.</p>
+    <button class="text-link" data-project="careem"><span data-key="view">View project</span> ↗</button>
+   </article>
+  </div>
+ </section>
+ <section id="about" class="about wrap">
+  <div class="kicker">02 / ABOUT</div>
+  <div class="about-grid"><h2 data-key="aboutTitle">A visual practice<br>with <em>purpose.</em></h2>
+   <div><p data-key="aboutText">I’m Mohammad Monged. This portfolio brings together explorations in visual identity and digital interface design, with an interest in expressive form and clear, usable layouts.</p>
+   <div class="skills"><span data-key="identity">Visual identity</span><span data-key="ui">Interface design</span><span data-key="vector">Vector art</span></div></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap footer"><span>MM / Mohammad Monged</span><a href="#top" data-key="top">Back to top ↑</a></footer>
+<dialog id="detail">
+ <div class="dialog-top"><span class="kicker" data-key="case">PROJECT DETAILS</span><button id="close" aria-label="Close project">×</button></div>
+ <div id="detail-content"></div>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>
+
