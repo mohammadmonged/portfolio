@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>Mohammad Monged | Visual Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="#home" aria-label="Mohammad Monged">
+      <span class="mark">M<span>M</span></span>
+      <span class="brand-text">Mohammad Monged<small data-i18n="brandSub">ملف أعمال بصري</small></span>
+    </a>
+    <nav aria-label="Navigation">
+      <a href="#work" data-i18n="navWork">الأعمال</a>
+      <a href="#about" data-i18n="navAbout">نبذة</a>
+      <button class="language" id="language" type="button" aria-label="Change language">EN</button>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span><span data-i18n="eyebrow">تصميم واجهات وموشن جرافيك</span></div>
+        <h1 data-i18n="headline">أفكار تتحول<br><em>إلى تجربة.</em></h1>
+        <p data-i18n="intro">ملف أعمال يجمع تصاميم الواجهات الرقمية وتجارب الحركة، من الفكرة إلى العرض البصري.</p>
+        <a class="primary" href="#work"><span data-i18n="explore">استكشف الأعمال</span><span aria-hidden="true">↘</span></a>
+      </div>
+      <button class="hero-visual" type="button" data-project="careem" aria-label="عرض مشروع كريم">
+        <span class="visual-grid"></span><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        <span class="visual-label">01 / FEATURED</span>
+        <span class="device device-back"><img src="assets/careem-5.png" alt=""></span>
+        <span class="device device-front"><img src="assets/careem-4.png" alt="واجهة كريم"></span>
+        <span class="visual-caption"><b>Careem</b><small>FIGMA / UI DESIGN</small></span>
+        <span class="round-arrow" aria-hidden="true">↗</span>
+      </button>
+    </section>
+    <section id="work" class="work wrap">
+      <div class="section-heading"><div><div class="kicker">01 / WORK</div><h2 data-i18n="selected">الأعمال المختارة</h2></div><span class="count">05 PROJECTS</span></div>
+      <div class="project-grid">
+        <article class="card">
+          <button class="cover careem-cover" type="button" data-project="careem" aria-label="عرض مشروع كريم">
+            <span class="mini-label">CAREEM / UI</span>
+            <span class="mini-device"><img src="assets/careem-4.png" alt=""></span>
+            <span class="mini-device second"><img src="assets/careem-5.png" alt=""></span>
+            <span class="round-arrow">↗</span>
+          </button>
+          <div class="meta"><span>FIGMA</span><span>01 / 05</span></div>
+          <h3>Careem App Redesign</h3>
+          <p data-i18n="careemDesc">إعادة تصميم واجهات كريم لخدمات الطعام والبقالة باللغة العربية.</p>
+          <button class="text-button" type="button" data-project="careem" data-i18n="view">عرض المشروع ↗</button>
+        </article>
+        <article class="card">
+          <div class="cover shifaa-cover">
+            <span class="mini-label">SHIFAA / UI</span>
+            <span class="health-symbol" aria-hidden="true">✚</span>
+            <span class="pending" data-i18n="pending">بانتظار ملف المشروع</span>
+          </div>
+          <div class="meta"><span>FIGMA</span><span>02 / 05</span></div>
+          <h3 data-i18n="shifaaTitle">شفاء</h3>
+          <p data-i18n="shifaaDesc">سيُضاف عرض المشروع عند توفر ملف Figma أو رابط المعاينة.</p>
+        </article>
+        <article class="card">
+          <button class="cover motion-cover" type="button" data-project="mmo" aria-label="تشغيل فيديو MMO">
+            <span class="motion-lines"></span><span class="mini-label">MMO / MOTION</span>
+            <span class="mmo-type">MMO</span><span class="play-icon">▶</span>
+          </button>
+          <div class="meta"><span>AFTER EFFECTS</span><span>03 / 05</span></div>
+          <h3>MMO</h3>
+          <p data-i18n="mmoDesc">فيديو موشن جرافيك من مشروع After Effects.</p>
+          <button class="text-button" type="button" data-project="mmo" data-i18n="watch">تشغيل الفيديو ▶</button>
+        </article>
+        <article class="card">
+          <button class="cover artwork-cover" type="button" data-project="pilot" aria-label="عرض مشروع طياريان"><img src="assets/طياريان.png" alt="طياريان"><span class="round-arrow">↗</span></button>
+          <div class="meta"><span>ILLUSTRATOR</span><span>04 / 05</span></div>
+          <h3>طياريان</h3><p data-i18n="pilotDesc">تصميم إعلان لبرامج تدريب الطيارين.</p>
+          <button class="text-button" type="button" data-project="pilot" data-i18n="view">عرض المشروع ↗</button>
+        </article>
+        <article class="card">
+          <button class="cover artwork-cover" type="button" data-project="coffee" aria-label="عرض مشروع بن العميد"><img src="assets/coffee.png" alt="بن العميد"><span class="round-arrow">↗</span></button>
+          <div class="meta"><span>PHOTOSHOP</span><span>05 / 05</span></div>
+          <h3>بن العميد</h3><p data-i18n="coffeeDesc">تصميم إعلان بصري للقهوة العربية.</p>
+          <button class="text-button" type="button" data-project="coffee" data-i18n="view">عرض المشروع ↗</button>
+        </article>
+      </div>
+    </section>
+    <section class="about wrap" id="about">
+      <div class="kicker">02 / ABOUT</div>
+      <div class="about-grid">
+        <h2 data-i18n="aboutTitle">عن المصمم</h2>
+        <div><p data-i18n="aboutText">أنا محمد مونجد، مهتم بتصميم الواجهات والموشن جرافيك. يجمع هذا الملف أعمالي في Figma وAfter Effects.</p>
+          <div class="skills"><span>Figma</span><span>UI Design</span><span>After Effects</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© Mohammad Monged</span><a href="#home" data-i18n="top">العودة للأعلى ↑</a></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><span class="kicker">PROJECT / DETAILS</span><button id="close" type="button" aria-label="Close">×</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
