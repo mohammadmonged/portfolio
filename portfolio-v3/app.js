@@ -6,7 +6,7 @@ const strings = {
     intro:'ملف أعمال يجمع تصاميم الواجهات الرقمية وتجارب الحركة، من الفكرة إلى العرض البصري.',
     explore:'استكشف الأعمال', selected:'الأعمال المختارة',
     careemDesc:'إعادة تصميم واجهات كريم لخدمات الطعام والبقالة باللغة العربية.',
-    shifaaTitle:'شفاء', shifaaDesc:'سيُضاف عرض المشروع عند توفر ملف Figma أو رابط المعاينة.',
+    shifaaTitle:'شفاء', shifaaPreview:'نموذج تفاعلي ↗', shifaaDesc:'تصميم واجهات شفاء الصحية مع نموذج تفاعلي في Figma.',
     pending:'بانتظار ملف المشروع', mmoDesc:'فيديو موشن جرافيك من مشروع After Effects.',
     view:'عرض المشروع ↗', watch:'تشغيل الفيديو ▶', aboutTitle:'عن المصمم',
     aboutText:'أنا محمد مونجد، مهتم بتصميم الواجهات والموشن جرافيك. يجمع هذا الملف أعمالي في Figma وAfter Effects.',
@@ -22,7 +22,7 @@ const strings = {
     intro:'A portfolio of digital interfaces and motion studies, from the initial idea to the visual presentation.',
     explore:'Explore the work', selected:'Selected work',
     careemDesc:'An Arabic-first redesign of Careem’s food and grocery interfaces.',
-    shifaaTitle:'Shifaa', shifaaDesc:'The project preview will be added when its Figma file or link is available.',
+    shifaaTitle:'Shifaa', shifaaPreview:'Interactive prototype ↗', shifaaDesc:'A healthcare interface design with an interactive Figma prototype.',
     pending:'Project preview pending', mmoDesc:'A motion graphics video made in After Effects.',
     view:'View project ↗', watch:'Play video ▶', aboutTitle:'About the designer',
     aboutText:'I’m Mohammad Monged, interested in interface design and motion graphics. This portfolio brings together my work in Figma and After Effects.',
@@ -38,7 +38,11 @@ const dialog=document.querySelector('#project-dialog');
 const content=document.querySelector('#dialog-content');
 function showProject(project) {
   const s=strings[language];
-  if(project==='pilot' || project==='coffee') {
+  if(project==='shifaa') {
+    content.innerHTML='<h2 id="dialog-title">'+s.shifaaTitle+'</h2><p>'+s.shifaaDesc+'</p>'+
+      '<iframe class="figma-preview" title="Shifaa Figma prototype" src="https://embed.figma.com/proto/OouvH2AYSxdZfE1hlzZlrj/%D8%B4%D9%81%D8%A7%D8%A1?node-id=39-226&amp;page-id=39%3A4&amp;starting-point-node-id=39%3A7&amp;embed-host=share" allowfullscreen></iframe>'+
+      '<div class="actions"><a target="_blank" rel="noopener noreferrer" href="https://www.figma.com/proto/OouvH2AYSxdZfE1hlzZlrj/%D8%B4%D9%81%D8%A7%D8%A1?node-id=39-226&amp;page-id=39%3A4&amp;starting-point-node-id=39%3A7">'+s.figma+'</a></div>';
+  } else if(project==='pilot' || project==='coffee') {
     const pilot=project==='pilot', asset=pilot?'طياريان.png':'coffee.png';
     content.innerHTML='<img class="project-art" src="assets/'+asset+'" alt=""><h2 id="dialog-title">'+(pilot?(language==='ar'?'طياريان':'Tayarian'):(language==='ar'?'بن العميد':'Al Ameed Coffee'))+'</h2><p>'+s[project+'Desc']+'</p>';
   } else if(project==='careem') {
