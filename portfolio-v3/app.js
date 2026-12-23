@@ -1,5 +1,6 @@
 const strings = {
   ar: {
+    designerName:'محمد منجد', copyright:'© محمد منجد',
     pilotDesc:'تصميم إعلان لبرامج تدريب الطيارين.', coffeeDesc:'تصميم إعلان بصري للقهوة العربية.',
     brandSub:'ملف أعمال بصري', navWork:'الأعمال', navAbout:'نبذة',
     eyebrow:'تصميم واجهات وموشن جرافيك', headline:'أفكار تتحول<br><em>إلى تجربة.</em>',
@@ -9,13 +10,14 @@ const strings = {
     shifaaTitle:'شفاء', shifaaPreview:'نموذج تفاعلي ↗', shifaaDesc:'تصميم واجهات شفاء الصحية مع نموذج تفاعلي في Figma.',
     pending:'بانتظار ملف المشروع', mmoDesc:'فيديو موشن جرافيك من مشروع After Effects.',
     view:'عرض المشروع ↗', watch:'تشغيل الفيديو ▶', aboutTitle:'عن المصمم',
-    aboutText:'أنا محمد مونجد، مهتم بتصميم الواجهات والموشن جرافيك. يجمع هذا الملف أعمالي في Figma وAfter Effects.',
-    top:'العودة للأعلى ↑', count:'٠5 مشاريع', careemTitle:'إعادة تصميم تطبيق كريم',
+    aboutText:'أنا محمد منجد، مهتم بتصميم الواجهات والموشن جرافيك. يجمع هذا الملف أعمالي في Figma وAfter Effects.',
+    top:'العودة للأعلى ↑', count:'٠٥ مشاريع', careemTitle:'إعادة تصميم تطبيق كريم',
     careemBody:'دراسة لتجربة الاستخدام في خدمات الطعام والبقالة، بواجهات عربية تراعي وضوح التنقل والعروض.',
     figma:'فتح نموذج Figma التفاعلي ↗', mmoBody:'عرض الفيديو النهائي لمشروع MMO المنفذ باستخدام After Effects.',
     videoFallback:'متصفحك لا يدعم تشغيل الفيديو. يمكنك فتح ملف الفيديو مباشرة.', videoLink:'فتح ملف الفيديو ↗'
   },
   en: {
+    designerName:'Mohammad Monged', copyright:'© Mohammad Monged',
     pilotDesc:'A promotional design for pilot training programs.', coffeeDesc:'A visual advertisement for Arabic coffee.',
     brandSub:'Visual portfolio', navWork:'Work', navAbout:'About',
     eyebrow:'Interface design & motion graphics', headline:'Ideas made<br><em>visible.</em>',

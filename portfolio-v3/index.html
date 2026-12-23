@@ -7,15 +7,16 @@
   <title>Mohammad Monged | Visual Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    .hero-shifaa{background:linear-gradient(140deg,#23483e,#52836f 58%,#9dc5ad);color:#fff}
-    .hero-health{position:absolute;left:50%;top:43%;transform:translate(-50%,-50%);display:grid;place-items:center;width:43%;aspect-ratio:1;border-radius:28%;background:linear-gradient(145deg,#e4f4e9,#a6d1b7);color:#427b61;font-size:clamp(70px,12vw,190px);line-height:1;box-shadow:0 24px 55px #163b3166;direction:ltr}
+    .footer{gap:12px;flex-wrap:wrap}
+    .hero-mmo{background:radial-gradient(ellipse at 65% 30%,#7753c9,#33244e 52%,#181323);color:#eee6ff}
+    .hero-mmo-type{position:absolute;left:50%;top:43%;transform:translate(-50%,-50%) rotate(-8deg);font-size:clamp(70px,12vw,190px);font-weight:900;letter-spacing:-.1em;line-height:1;color:#cbb8ff;text-shadow:5px 7px 0 #6c49b8,10px 15px 24px #1b102a88}
   </style>
 </head>
 <body>
   <header class="site-header wrap">
-    <a class="brand" href="#home" aria-label="Mohammad Monged">
+    <a class="brand" href="#home" aria-label="محمد منجد">
       <span class="mark">M<span>M</span></span>
-      <span class="brand-text">Mohammad Monged<small data-i18n="brandSub">ملف أعمال بصري</small></span>
+      <span class="brand-text"><span data-i18n="designerName">محمد منجد</span><small data-i18n="brandSub">ملف أعمال بصري</small></span>
     </a>
     <nav aria-label="Navigation">
       <a href="#work" data-i18n="navWork">الأعمال</a>
@@ -31,27 +32,26 @@
         <p data-i18n="intro">ملف أعمال يجمع تصاميم الواجهات الرقمية وتجارب الحركة، من الفكرة إلى العرض البصري.</p>
         <a class="primary" href="#work"><span data-i18n="explore">استكشف الأعمال</span><span aria-hidden="true">↘</span></a>
       </div>
-      <button class="hero-visual hero-shifaa" type="button" data-project="shifaa" aria-label="عرض مشروع شفاء">
+      <button class="hero-visual hero-mmo" type="button" data-project="mmo" aria-label="تشغيل فيديو MMO">
         <span class="visual-grid"></span><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
         <span class="visual-label">01 / FEATURED</span>
-        <span class="hero-health" aria-hidden="true">✚</span>
-        <span class="visual-caption"><b>Shifaa</b><small>FIGMA / UI DESIGN</small></span>
-        <span class="round-arrow" aria-hidden="true">↗</span>
+        <span class="hero-mmo-type" aria-hidden="true">MMO</span>
+        <span class="visual-caption"><b>MMO</b><small>AFTER EFFECTS / MOTION</small></span>
+        <span class="round-arrow" aria-hidden="true">▶</span>
       </button>
     </section>
     <section id="work" class="work wrap">
       <div class="section-heading"><div><div class="kicker">01 / WORK</div><h2 data-i18n="selected">الأعمال المختارة</h2></div><span class="count">05 PROJECTS</span></div>
       <div class="project-grid">
         <article class="card">
-          <button class="cover shifaa-cover" type="button" data-project="shifaa" aria-label="عرض مشروع شفاء">
-            <span class="mini-label">SHIFAA / UI</span>
-            <span class="health-symbol" aria-hidden="true">✚</span>
-            <span class="pending" data-i18n="shifaaPreview">نموذج تفاعلي ↗</span>
+          <button class="cover motion-cover" type="button" data-project="mmo" aria-label="تشغيل فيديو MMO">
+            <span class="motion-lines"></span><span class="mini-label">MMO / MOTION</span>
+            <span class="mmo-type">MMO</span><span class="play-icon">▶</span>
           </button>
-          <div class="meta"><span>FIGMA</span><span>01 / 05</span></div>
-          <h3 data-i18n="shifaaTitle">شفاء</h3>
-          <p data-i18n="shifaaDesc">تصميم واجهات شفاء الصحية مع نموذج تفاعلي في Figma.</p>
-          <button class="text-button" type="button" data-project="shifaa" data-i18n="view">عرض المشروع ↗</button>
+          <div class="meta"><span>AFTER EFFECTS</span><span>01 / 05</span></div>
+          <h3>MMO</h3>
+          <p data-i18n="mmoDesc">فيديو موشن جرافيك من مشروع After Effects.</p>
+          <button class="text-button" type="button" data-project="mmo" data-i18n="watch">تشغيل الفيديو ▶</button>
         </article>
         <article class="card">
           <button class="cover careem-cover" type="button" data-project="careem" aria-label="عرض مشروع كريم">
@@ -66,14 +66,15 @@
           <button class="text-button" type="button" data-project="careem" data-i18n="view">عرض المشروع ↗</button>
         </article>
         <article class="card">
-          <button class="cover motion-cover" type="button" data-project="mmo" aria-label="تشغيل فيديو MMO">
-            <span class="motion-lines"></span><span class="mini-label">MMO / MOTION</span>
-            <span class="mmo-type">MMO</span><span class="play-icon">▶</span>
+          <button class="cover shifaa-cover" type="button" data-project="shifaa" aria-label="عرض مشروع شفاء">
+            <span class="mini-label">SHIFAA / UI</span>
+            <span class="health-symbol" aria-hidden="true">✚</span>
+            <span class="pending" data-i18n="shifaaPreview">نموذج تفاعلي ↗</span>
           </button>
-          <div class="meta"><span>AFTER EFFECTS</span><span>03 / 05</span></div>
-          <h3>MMO</h3>
-          <p data-i18n="mmoDesc">فيديو موشن جرافيك من مشروع After Effects.</p>
-          <button class="text-button" type="button" data-project="mmo" data-i18n="watch">تشغيل الفيديو ▶</button>
+          <div class="meta"><span>FIGMA</span><span>03 / 05</span></div>
+          <h3 data-i18n="shifaaTitle">شفاء</h3>
+          <p data-i18n="shifaaDesc">تصميم واجهات شفاء الصحية مع نموذج تفاعلي في Figma.</p>
+          <button class="text-button" type="button" data-project="shifaa" data-i18n="view">عرض المشروع ↗</button>
         </article>
         <article class="card">
           <button class="cover artwork-cover" type="button" data-project="pilot" aria-label="عرض مشروع طياريان"><img src="assets/طياريان.png" alt="طياريان"><span class="round-arrow">↗</span></button>
@@ -93,17 +94,17 @@
       <div class="kicker">02 / ABOUT</div>
       <div class="about-grid">
         <h2 data-i18n="aboutTitle">عن المصمم</h2>
-        <div><p data-i18n="aboutText">أنا محمد مونجد، مهتم بتصميم الواجهات والموشن جرافيك. يجمع هذا الملف أعمالي في Figma وAfter Effects.</p>
+        <div><p data-i18n="aboutText">أنا محمد منجد، مهتم بتصميم الواجهات والموشن جرافيك. يجمع هذا الملف أعمالي في Figma وAfter Effects.</p>
           <div class="skills"><span>Figma</span><span>UI Design</span><span>After Effects</span></div>
         </div>
       </div>
     </section>
   </main>
-  <footer class="wrap footer"><span>© Mohammad Monged</span><a href="#home" data-i18n="top">العودة للأعلى ↑</a></footer>
+  <footer class="wrap footer"><span data-i18n="copyright">© محمد منجد</span><a href="mailto:mmonged54@gmail.com">mmonged54@gmail.com</a><a href="#home" data-i18n="top">العودة للأعلى ↑</a></footer>
   <dialog id="project-dialog" aria-labelledby="dialog-title">
     <div class="dialog-head"><span class="kicker">PROJECT / DETAILS</span><button id="close" type="button" aria-label="Close">×</button></div>
     <div id="dialog-content"></div>
   </dialog>
-  <script src="app.js?v=order-3"></script>
+  <script src="app.js?v=contact-mmo-5"></script>
 </body>
 </html>
